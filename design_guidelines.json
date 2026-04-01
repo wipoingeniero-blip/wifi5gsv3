@@ -1,0 +1,96 @@
+{
+  "theme": "Dark",
+  "archetype": "Archetype 4 (Swiss & High-Contrast)",
+  "brand": {
+    "name": "WIFI5GS",
+    "colors": {
+      "primary": "#00A8E8",
+      "secondary": "#FF6B35"
+    },
+    "logo_url": "https://customer-assets.emergentagent.com/job_2e8599c5-b2ae-4bb2-978a-5a74d4bd9140/artifacts/o3j209w9_ChatGPT%20Image%2011%20mar%202026%2C%2005_59_50%20a.m..png"
+  },
+  "typography": {
+    "headings": {
+      "font": "Outfit",
+      "weights": ["600", "700"],
+      "spacing": "tracking-tight"
+    },
+    "body": {
+      "font": "IBM Plex Sans",
+      "weights": ["400", "500"]
+    },
+    "mono": {
+      "font": "JetBrains Mono"
+    }
+  },
+  "colors": {
+    "background": "#050505",
+    "surface": "#0F0F10",
+    "surface_glass": "rgba(15, 15, 16, 0.7)",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "primary": "#00A8E8",
+    "primary_foreground": "#FFFFFF",
+    "secondary": "#FF6B35",
+    "secondary_foreground": "#FFFFFF",
+    "accent": "#00A8E8"
+  },
+  "layout_and_spacing": {
+    "grid_system": "Bento grid (Mode A) for the landing page features and marketing, Control Room (Mode B) for the post-login dashboard.",
+    "spacing_scale": "Generous padding. p-8 to p-12 for bento cards, py-24 for main sections.",
+    "borders": "1px solid border-white/10 on surfaces.",
+    "radius": "rounded-2xl for main cards, rounded-full for buttons."
+  },
+  "components_strategy": {
+    "cards": "Glassmorphism with backdrop-blur-xl, subtle white borders.",
+    "buttons": "Primary buttons use #00A8E8 or #FF6B35. High contrast hover states (e.g., hover:bg-opacity-80). MUST have data-testid attributes.",
+    "forms": "Customized Shadcn inputs with dark backgrounds (bg-black/40), ring focus in primary color.",
+    "navigation": "Sticky glass header with logo and primary links."
+  },
+  "media": {
+    "logo": [
+      {
+        "url": "https://customer-assets.emergentagent.com/job_2e8599c5-b2ae-4bb2-978a-5a74d4bd9140/artifacts/o3j209w9_ChatGPT%20Image%2011%20mar%202026%2C%2005_59_50%20a.m..png",
+        "description": "WIFI5GS logo",
+        "category": "logo"
+      }
+    ],
+    "hero_carousel": [
+      {
+        "url": "https://images.pexels.com/photos/17194840/pexels-photo-17194840.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Glowing fiber optic blue/purple",
+        "category": "carousel"
+      },
+      {
+        "url": "https://images.pexels.com/photos/12932191/pexels-photo-12932191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Illuminated fiber optic blue/green",
+        "category": "carousel"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1772550018808-ebbcc271726c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHw0fHxmaWJlciUyMG9wdGljJTIwY2FibGVzJTIwZ2xvd2luZyUyMHRlY2h8ZW58MHx8fHwxNzc0OTkyNzMwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Blue swirling vortex technology",
+        "category": "carousel"
+      }
+    ],
+    "mekaplace_promo": [
+      {
+        "url": "https://images.unsplash.com/photo-1773999088234-b7c26a681ff8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwxfHxmaWJlciUyMG9wdGljJTIwY2FibGVzJTIwZ2xvd2luZyUyMHRlY2h8ZW58MHx8fHwxNzc0OTkyNzMwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Golden fiber optic lights against black background",
+        "category": "background"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install and use @phosphor-icons/react for iconography.",
+    "Use framer-motion for carousel transitions and AI chatbot micro-interactions.",
+    "Build a high-impact Hero Section: Full width carousel using the 'hero_carousel' media URLs, a max opacity bg-black/50 overlay so content is readable.",
+    "Hero CTAs: 'Técnicos' (links to https://wifi5gs-social-frontend-vdmi.vercel.app/) and 'Clientes/Planes' (smooth scrolls to plans section).",
+    "Build a Plan Selection Section: Cards for 50M, 100M, 300M, 500M with hover effects and clear pricing/features.",
+    "Build the AI Chatbot Interaction: A mocked chat interface where the user selects a plan and the AI simulates processing and generates an 'activation code'.",
+    "Build Authentication flow: Login and Registration screens using Shadcn forms.",
+    "Build User Dashboard: Post-login area where the user sees their active plan, connection status, and history of generated activation codes.",
+    "Build Mekaplace Promo: A distinct banner section using the 'mekaplace_promo' background, promoting Mekaplace with a CTA linking to https://wifi5gs-social-frontend-vdmi.vercel.app/hotspot-auth.",
+    "Testing: Add 'data-testid' to ALL buttons, links, form inputs, and key interactive elements."
+  ]
+}
